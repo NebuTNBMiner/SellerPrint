@@ -1,4 +1,4 @@
-# UmaUmaCruise
+# Lyapunov
 
 ## 概要
 

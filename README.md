@@ -1,4 +1,4 @@
-# CocricotLite
+# UmaUmaCruise
 
 ## 概要
 

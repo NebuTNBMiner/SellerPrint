@@ -1,4 +1,4 @@
-# kusa
+# CocricotLite
 
 ## 概要
 

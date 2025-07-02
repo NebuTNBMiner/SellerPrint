@@ -16,16 +16,17 @@ def make_fcc_pure(L, rho):
     a = L / m
     ha = a * 0.5
     atoms = []
-    for ix in range(m):
-        for iy in range(m):
-            for iz in range(m):
-                x = ix * a
-                y = iy * a
-                z = iz * a
-                atoms.append((x, y, z))
-                atoms.append((x + ha, y + ha, z))
-                atoms.append((x + ha, y, z + ha))
-                atoms.append((x, y + ha, z + ha))
+    for i in range(m**3):
+        ix = i % m
+        iy = (i // m) % m
+        iz = i // (m * m)
+        x = ix * a
+        y = iy * a
+        z = iz * a
+        atoms.append((x, y, z))
+        atoms.append((x + ha, y + ha, z))
+        atoms.append((x + ha, y, z + ha))
+        atoms.append((x, y + ha, z + ha))
     return atoms
 
 
